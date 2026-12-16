@@ -1,2 +1,18 @@
 # PhysicsExplorer
-A website that presents theoretical concepts in classical physics, as well as unit conversions.
+A web-based educational platform designed to present fundamental concepts of classical physics and provide useful unit conversion tools.
+
+The website aims to make physics concepts easier to explore through an organized interface and interactive features.
+
+## Features
+- Educational content covering theoretical concepts in classical physics.
+- Unit conversion tools for different physical measurements.
+- Organized sections for exploring physics topics.
+- User-friendly interface.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## Project Type
+Academic team project.
