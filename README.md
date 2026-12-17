@@ -1,6 +1,6 @@
 <p align="center">
   <img src="PhysicsExplorer-banner.gif"
-       alt="PhysicsExplorer - Explore the Laws of the Universe"
+       alt="PhysicsExplorer"
        width="100%">
 </p>
 
