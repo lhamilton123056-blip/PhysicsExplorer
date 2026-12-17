@@ -360,10 +360,10 @@ main .capa {
     background-image: url('https://www.iucn.org/sites/default/files/content/images/2019/dna_pixabay.jpg');
 }
 .rel #quimica {
-    background-image: url('https://idunmedicinaestetica.es/wp-content/uploads/que-aporta-la-quimica-en-la-medicina-1.webp');
+    background-image: url('https://img.magnific.com/fotos-premium/resumen-antecedentes-que-representan-conceptos-e-innovaciones-cientificas_1235831-28905.jpg?semt=ais_hybrid&w=740&q=80');
 }
 .rel #mine {
-    background-image: url('https://beiz.jp/images_P/twinkle/twinkle_00063.jpg');
+    background-image: url('https://i.pinimg.com/736x/35/66/33/3566337c259b6e3417fd3b12d33ea1b2.jpg');
 }
 @media (max-width:700px) {
     .rel .mate h1,
@@ -784,7 +784,7 @@ main .capa {
 }
 
 .tipos-fisica2 .contenido2 .izquierda .b2 .imagen2 {
-    background-image: url('https://cdn.businessinsider.es/sites/navi.axelspringer.es/public/media/image/2023/03/teorias-einstein-2989094.jpg?tf=3840x');
+    background-image: url('https://i.pinimg.com/736x/5d/a5/68/5da56841f9ba9a3d1b6ab002549c29c6.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -793,7 +793,7 @@ main .capa {
 }
 
 .tipos-fisica2 .contenido2 .izquierda .b3 .imagen3 {
-    background-image: url('https://abdatum.com/media/images/fisica-nuclear.jpg');
+    background-image: url('https://i.pinimg.com/1200x/50/87/14/508714deff40b072ee30944d0944bc40.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1198,7 +1198,7 @@ main .capa {
     font-size: 18.5px;
 }
 .sist .contenido-sist .sec1-sist .text1-sist  {
-    text-align: center;
+    /* text-align: center; */
     font-size: 17px;
 }
 @media (max-width:750px) {
