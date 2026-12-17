@@ -288,3 +288,122 @@ main .capa {
     }
 
 }
+
+/*-------------------------------------------------------relaciones--------------------------------------------------*/
+.rel {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+    color: white;
+    overflow: hidden;
+}
+.rel .mate,
+.rel .astro,
+.rel .bio,
+.rel .quimica,
+.rel .mine {
+    min-height: 100vh;
+
+    background: #fff;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+    height: 100vh;
+    padding: 10%;
+    position: relative;
+}
+.rel .mate::after,
+.rel .astro::after,
+.rel .bio::after,
+.rel .quimica::after,
+.rel .mine::after {
+    content: '';
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.774);
+    box-shadow: 15px 15px 15px 30px  rgb(233, 27, 27);
+    position: absolute;
+    z-index: 1;
+}
+.rel .mate h1,
+.rel .astro h1,
+.rel .bio h1,
+.rel .quimica h1,
+.rel .mine h1{
+    text-align: center;
+    font-size: 70px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 7%;
+    position: relative;;
+    z-index: 2;
+}
+
+.rel .mate p,
+.rel .astro p,
+.rel .bio p,
+.rel .quimica p,
+.rel .mine p {
+    text-align: center;
+    font-size: 23px;
+    position: relative;
+    z-index: 2;
+}
+.rel #mate {
+    background-image: url('../imagenes_y_videos/mate.jpg');
+}
+.rel #astro {
+    background-image: url('https://skyandaluz.com/wp-content/uploads/2021/10/astronomia-de-posicion.jpg');
+}
+.rel #bio {
+    background-image: url('https://www.iucn.org/sites/default/files/content/images/2019/dna_pixabay.jpg');
+}
+.rel #quimica {
+    background-image: url('https://idunmedicinaestetica.es/wp-content/uploads/que-aporta-la-quimica-en-la-medicina-1.webp');
+}
+.rel #mine {
+    background-image: url('https://beiz.jp/images_P/twinkle/twinkle_00063.jpg');
+}
+@media (max-width:700px) {
+    .rel .mate h1,
+    .rel .astro h1,
+    .rel .bio h1,
+    .rel .quimica h1,
+    .rel .mine h1 {
+        font-size: 50px;
+        margin-left: 0px;
+    }
+    .rel .mate p,
+    .rel .astro p,
+    .rel .bio p,
+    .rel .quimica p,
+    .rel .mine p {
+        font-size: 20px;
+    }
+}
+@media (max-width:530px) {
+    .rel .mate h1,
+    .rel .astro h1,
+    .rel .bio h1,
+    .rel .quimica h1,
+    .rel .mine h1 {
+        font-size: 30px;
+        margin-left: 0px;
+    }
+    .rel .mate p,
+    .rel .astro p,
+    .rel .bio p,
+    .rel .quimica p,
+    .rel .mine p {
+        font-size: 18px;
+    }
+}
+#rel,
+#rel2,
+#rel3,
+#rel4,
+#rel5,
+#botonocultrel {
+    display: none;
+}
