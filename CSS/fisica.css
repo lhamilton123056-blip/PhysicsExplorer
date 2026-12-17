@@ -951,3 +951,154 @@ main .capa {
         width: 100%;
     }
 }
+
+/*--------------------------ultima de tipos de fisica ------------------*/
+.tipos-fisica-ult {
+    width: 100%;
+}
+
+.tipos-fisica-ult .contenido-ult {
+    display: flex;
+    width: 100%;
+    color: white;
+    min-height: 60vh;
+}
+
+.tipos-fisica-ult .contenido-ult .sec-ult1,
+.tipos-fisica-ult .contenido-ult .sec-ult2,
+.tipos-fisica-ult .contenido-ult .sec-ult3 {
+    width: 33.33%;
+    background-color: rgba(37, 73, 97, 0.726);
+    margin: 9px;
+    padding: 20px;
+}
+
+.tipos-fisica-ult .contenido-ult .sec-ult1 .ult-imagen1 {
+    width: 100%;
+    height: 270px;
+    background-image: url('https://blogs.ugto.mx/rea/wp-content/uploads/sites/71/2022/03/10186702.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: cover;
+}
+
+.tipos-fisica-ult .contenido-ult .sec-ult2 .ult-imagen2 {
+    width: 100%;
+    height: 250px;
+    background-image: url('https://i0.wp.com/www.adelantosdigital.com/web/wp-content/uploads/2016/02/TEORIA-LUZ.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: cover;
+}
+
+.tipos-fisica-ult .contenido-ult .sec-ult3 .ult-imagen3 {
+    width: 100%;
+    height: 250px;
+    background-image: url('https://images.griddo.universitatcarlemany.com/c/cover/q/65/w/1344/h/768/f/jpeg/depositphotos-13997617-s');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: cover;
+}
+
+.tipos-fisica-ult .contenido-ult .sec-ult1 .ulttext1 h1,
+.tipos-fisica-ult .contenido-ult .sec-ult2 .ulttext2 h1,
+.tipos-fisica-ult .contenido-ult .sec-ult3 .ulttext3 h1 {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 5%;
+    font-size: 25px;
+}
+
+.tipos-fisica-ult .contenido-ult .sec-ult1 .ulttext1 p,
+.tipos-fisica-ult .contenido-ult .sec-ult2 .ulttext2 p,
+.tipos-fisica-ult .contenido-ult .sec-ult3 .ulttext3 p {
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+@media (max-width:1240px) {
+    .contenido-ult {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .tipos-fisica-ult .contenido-ult .sec-ult1,
+    .tipos-fisica-ult .contenido-ult .sec-ult2,
+    .tipos-fisica-ult .contenido-ult .sec-ult3 {
+        width: 96%;
+    }
+
+}
+/*ocultar todo para que los botones funcionen*/
+
+#todo_f_moderno0,
+#todo_f_moderno,
+#todo_f_moderno2,
+#todo_f_moderno3,
+#todo_f_moderno4,
+#todo_f_clasico,
+#todo_f_clasico2,
+#todo_f_clasico3,
+#todo_f_clasico4,
+#todo_f_clasico0 {
+    display: none;
+} 
+/*-------------boton ver fisica clasica----------*/
+.boton-verfic {
+    width: 100%;
+}
+
+.boton-verfic button {
+    margin: 10%;
+    padding: 20px;
+    border-style: none;
+    border-radius: 40px;
+    text-transform: uppercase;
+    font-size: 25px;
+    border: 2px solid rgb(22, 230, 91);
+    color: white;
+    background-color: black;
+    transition: all 1s;
+
+}
+
+.boton-verfic button:hover {
+    transform: translateY(-5px);
+    box-shadow: inset 2px 2px 150px rgb(23, 168, 66),
+        0 0 5px #000000, 0 0 15px #12b86a,
+        0 0 25px #36d331b6, 0 0 60px #1cd195cc;
+
+    transition: all 1s;
+}
+
+/*-------------boton ocultar todo----------*/
+.boton-ocult {
+    width: 100%;
+}
+
+.boton-ocult button {
+    margin: 10%;
+    padding: 20px;
+    border-style: none;
+    border-radius: 40px;
+    text-transform: uppercase;
+    font-size: 25px;
+    border: 2px solid rgb(104, 26, 26);
+    color: white;
+    background-color: black;
+    transition: all 1s;
+
+}
+
+.boton-ocult button:hover {
+    transform: translateY(-5px);
+    text-shadow: 2px 2px 10px white;
+    box-shadow: inset 2px 2px 150px rgb(122, 14, 46),
+        0 0 5px #000000, 0 0 15px #f52727,
+        0 0 25px #f32054b6, 0 0 60px #d41565cc;
+
+    transition: all 1s;
+}
