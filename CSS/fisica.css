@@ -624,3 +624,330 @@ main .capa {
         padding: 20px;
     }
 }
+
+/*----------------------------------paginas de los tipos de fisicas---------------------------------------------*/
+.tipos-fisica1 {
+    width: 100%;
+    min-height: 50vh;
+    padding: 10px;
+}
+
+.tipos-fisica1 .contenido1 {
+    display: flex;
+    width: 100%;
+    background-color: rgba(37, 73, 97, 0.726);
+}
+
+.tipos-fisica1 .contenido1 .textos1,
+.tipos-fisica1 .contenido1 .video1 {
+    width: 50%;
+}
+
+.tipos-fisica1 .contenido1 .textos1 {
+
+    padding: 40px;
+    color: white;
+}
+
+.tipos-fisica1 .contenido1 .textos1 h1 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 5%;
+    margin-bottom: 10%;
+    text-transform: uppercase;
+}
+
+.tipos-fisica1 .contenido1 .textos1 p {
+    font-size: 20px;
+}
+
+.tipos-fisica1 .contenido1 .video1 video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width:700px) {
+    .contenido1 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .tipos-fisica1 .contenido1 .textos1,
+    .tipos-fisica1 .contenido1 .video1 {
+        width: 100%;
+    }
+}
+
+/*---------------------sec 2------------*/
+.tipos-fisica2 {
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+.tipos-fisica2 .contenido2 {
+    display: flex;
+    color: white;
+}
+
+.tipos-fisica2 .contenido2 .derecha,
+.tipos-fisica2 .contenido2 .izquierda {
+    width: 50%;
+    height: 101.5vh;
+}
+
+.tipos-fisica2 .contenido2 .derecha {
+    background-color: rgba(37, 73, 97, 0.726);
+
+}
+
+/*configuracion derecha (estoy cansado jefe)*/
+.tipos-fisica2 .contenido2 .derecha .video2 {
+    width: 100%;
+    height: 50%;
+}
+
+.tipos-fisica2 .contenido2 .derecha .video2 video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tipos-fisica2 .contenido2 .derecha .textos2 h1 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.tipos-fisica2 .contenido2 .derecha .textos2 p {
+    padding: 10px;
+    font-size: 20px;
+}
+
+/*configuracion izquierda */
+.tipos-fisica2 .contenido2 .izquierda {
+    min-height: 100vh;
+}
+
+
+.tipos-fisica2 .contenido2 .izquierda .b1,
+.tipos-fisica2 .contenido2 .izquierda .b2,
+.tipos-fisica2 .contenido2 .izquierda .b3 {
+    display: flex;
+    background-color: rgba(37, 73, 97, 0.726);
+    height: 33.33vh;
+    padding: 10px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+}
+
+.tipos-fisica2 .contenido2 .izquierda .copia1,
+.tipos-fisica2 .contenido2 .izquierda .copia2,
+.tipos-fisica2 .contenido2 .izquierda .copia3 {
+    margin-right: 5px;
+    margin-left: 0px;
+}
+
+.tipos-fisica2 .contenido2 .izquierda .b1 .textob11,
+.tipos-fisica2 .contenido2 .izquierda .b1 .imagen1,
+.tipos-fisica2 .contenido2 .izquierda .b2 .textob22,
+.tipos-fisica2 .contenido2 .izquierda .b2 .imagen2,
+.tipos-fisica2 .contenido2 .izquierda .b3 .textob11,
+.tipos-fisica2 .contenido2 .izquierda .b3 .imagen3 {
+    width: 50%;
+    padding: 10px;
+}
+
+.tipos-fisica2 .contenido2 .izquierda .b1 .textob11 h1,
+.tipos-fisica2 .contenido2 .izquierda .b2 .textob22 h1,
+.tipos-fisica2 .contenido2 .izquierda .b3 .textob11 h1 {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 5%;
+    font-size: 25px;
+}
+
+.tipos-fisica2 .contenido2 .izquierda .b1 .imagen1 {
+    background-image: url('https://concepto.de/wp-content/uploads/2018/08/mecanica-cuantica-atomo-e1533932163277.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    height: auto;
+}
+
+.tipos-fisica2 .contenido2 .izquierda .b2 .imagen2 {
+    background-image: url('https://cdn.businessinsider.es/sites/navi.axelspringer.es/public/media/image/2023/03/teorias-einstein-2989094.jpg?tf=3840x');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    height: auto;
+}
+
+.tipos-fisica2 .contenido2 .izquierda .b3 .imagen3 {
+    background-image: url('https://abdatum.com/media/images/fisica-nuclear.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    height: auto;
+}
+
+@media (max-width:980px) {
+    .tipos-fisica2 .contenido2 {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .tipos-fisica2 .contenido2 .derecha {
+        margin-top: 15px
+    }
+
+    .tipos-fisica2 .contenido2 .derecha,
+    .tipos-fisica2 .contenido2 .izquierda {
+        width: 100%;
+    }
+
+    .tipos-fisica2 .contenido2 .izquierda .b1,
+    .tipos-fisica2 .contenido2 .izquierda .b2,
+    .tipos-fisica2 .contenido2 .izquierda .b3 {
+        margin-left: 0px;
+        margin-bottom: 5px;
+    }
+
+    .tipos-fisica2 .contenido2 .izquierda .b1 {
+        margin-top: 5px;
+    }
+
+    .tipos-fisica2 .contenido2 .izquierda .copia1,
+    .tipos-fisica2 .contenido2 .izquierda .copia2,
+    .tipos-fisica2 .contenido2 .izquierda .copia3 {
+        margin-right: 0px;
+    }
+
+}
+
+/*----------------------------------3era seccion -----------------*/
+.tipos-fisica3 {
+    width: 100%;
+    padding: 5px;
+}
+
+.tipos-fisica3 .contenido3 {
+    display: flex;
+    width: 100%;
+    color: white;
+}
+
+.tipos-fisica3 .contenido3 .sec1,
+.tipos-fisica3 .contenido3 .sec2,
+.tipos-fisica3 .contenido3 .sec3 {
+    min-height: 50vh;
+    background-color: rgba(37, 73, 97, 0.726);
+    margin: 5px;
+    padding: 10px;
+
+}
+
+.tipos-fisica3 .contenido3 .sec1 {
+    width: 40%;
+    display: flex;
+}
+
+.tipos-fisica3 .contenido3 .sec2 {
+    width: 60%;
+    display: flex;
+}
+
+.tipos-fisica3 .contenido3 .sec1 .sectext {
+    width: 50%;
+}
+
+.tipos-fisica3 .contenido3 .sec1 .sectext h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 27px;
+    margin-top: 15%;
+    margin-bottom: 15%;
+}
+
+.tipos-fisica3 .contenido3 .sec1 .sectext p {
+    padding: 15px;
+    font-size: 18px;
+
+}
+
+.tipos-fisica3 .contenido3 .sec2 .sec2text2 h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 27px;
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+
+.tipos-fisica3 .contenido3 .sec2 .sec2text2 p {
+    padding: 15px;
+    font-size: 18px;
+}
+
+.tipos-fisica3 .contenido3 .sec1 .sec1img {
+    width: 50%;
+    height: 50vh;
+    background-image: url('https://img.freepik.com/fotos-premium/ilustracion-abstracta-fisica-nuclear-reaccion_361394-1032.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+
+.tipos-fisica3 .contenido3 .sec2 .sec2text2 {
+    width: 50%;
+}
+
+.tipos-fisica3 .contenido3 .sec2 .sec2img {
+    width: 50%;
+    height: 50vh;
+    background-image: url('https://www.ull.es/institutos/instituto-universitario-estudios-avanzados-fisica-atomica-molecular-fotonica/wp-content/uploads/sites/7/2019/07/atomica2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+
+.tipos-fisica3 .contenido3 .sec3 .sec3img {
+    width: 50%;
+    height: 50vh;
+    background-image: url('https://www.ull.es/institutos/instituto-universitario-estudios-avanzados-fisica-atomica-molecular-fotonica/wp-content/uploads/sites/7/2019/07/atomica2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+
+@media (max-width:1000px) {
+    .tipos-fisica3 .contenido3 {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .tipos-fisica3 .contenido3 .sec1,
+    .tipos-fisica3 .contenido3 .sec2 {
+        flex-direction: column;
+        width: 98%;
+    }
+
+    .tipos-fisica3 .contenido3 .sec1 .sectext,
+    .tipos-fisica3 .contenido3 .sec2 .sec2text2,
+    .tipos-fisica3 .contenido3 .sec1 .sec1img,
+    .tipos-fisica3 .contenido3 .sec2 .sec2img {
+        width: 100%;
+    }
+}
