@@ -525,3 +525,102 @@ main .capa {
         margin-left: 60%;
     }
 }
+
+/*-------------------------------------------------boton para ver los tipos de fisica-------------------------*/
+
+.boton-vertf {
+    width: 100%;
+    margin-top: 5%;
+    margin-bottom: 10%;
+}
+
+.boton-vertf button {
+    width: 200px;
+    height: 80px;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    background-color: black;
+    box-shadow: 0 0 5px #03f467, 0 0 15px #03f403;
+    transition: all 1s ;
+    
+}
+
+.boton-vertf button:hover {
+    /* -webkit-box-reflect: below
+            0.5px linear-gradient(transparent, #0005); */
+    background: rgb(22, 57, 71);
+    box-shadow: inset 2px 2px 150px rgb(75, 180, 107),
+        0 0 5px #000000, 0 0 15px #40a72b,
+        0 0 25px #3daa27b6, 0 0 60px #09cf1acc;
+    transform: translateY(-5px);
+    transition: all 1s ;
+}
+
+/*-------------------texto de presentacion a la fisica moderna y clasica-----------------*/
+.ficmod,
+.ficlas {
+    width: 100%;
+    min-height: 70vh;
+}
+.ficmod h1 {
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    text-transform: uppercase;
+    margin-bottom: 3%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    background-image: url('https://img.freepik.com/free-vector/abstract-design-background-with-blue-purple-gradient_1048-13167.jpg');
+    background-attachment: fixed;
+}
+.ficmod .parrafo {
+    width: 45%;
+    min-height: 60vh;
+    margin-left: 2%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    background-image: url('https://us.123rf.com/450wm/tchastudio/tchastudio2310/tchastudio231000961/214527178-fondo-de-luz-abstracto-papel-tapiz-colorido-degradado-borroso-suave-colores-pastel-suave-dise%C3%B1o-de.jpg?ver=6');
+    background-attachment: fixed;
+}
+.ficlas h1 {
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    text-transform: uppercase;
+    margin-bottom: 3%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    background-image: url('https://st2.depositphotos.com/1575949/7848/v/450/depositphotos_78486728-stock-illustration-abstract-triangle-spectrum-colors-texture.jpg');
+    background-attachment: fixed;
+}
+.ficlas .parrafo {
+    width: 45%;
+    min-height: 60vh;
+    margin-left: 2%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    background-image: url('https://www.gratistodo.com/wp-content/uploads/2017/02/degradados-wallpapers-1.jpg');
+    background-attachment: fixed;
+}
+.ficmod .parrafo p,
+.ficlas .parrafo p {
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+@media (max-width:800px) {
+    .ficmod .parrafo {
+        width: 100%;
+        padding: 20px;
+    }
+    .ficlas .parrafo {
+        width: 100%;
+        padding: 20px;
+    }
+}
