@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://cdn-icons-png.freepik.com/512/3334/3334091.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/fisica.css">
+    <title>Física | Pagina sobre lo que es la Física</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logof" data-aos="fade-down" data-aos-duration="800"><a href="../index.html">Menu</a></div>
+        <input type="checkbox" id="toggle">
+        <label for="toggle"><i style="font-size: 30px; color: white;" class="fa-solid fa-bars menu"
+                alt="menu"></i></label>
+        <nav class="navigation">
+            <ul data-aos="fade-down" data-aos-duration="800">
+                <li><a href="#">Sobre Física</a></li>
+                <li><a href="#">Temas +</a>
+                    <ul>
+                        <li><a href="./friccion.html">Fricción</a></li>
+                        <li><a href="./e_cinetica.html">Energía Cinética</a></li>
+                        <li><a href="./e_potencial.html">Energía Potencial</a></li>
+                        <li><a href="./trabajo.html">Trabajo</a></li>
+                        <li><a href="./potencia.html">Potencia</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Nosotros +</a>
+                    <ul>
+                        <li><a href="./conclusiones.html">Conclusiones</a></li>
+                        <li><a href="./bibliografias.html">Bibliografias</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+
+    <main id="hero">
+        <div class="promo">
+            <h1 data-aos="fade-up" data-aos-duration="950">Fisica</h1>
+            <p data-aos="zoom-out" data-aos-duration="1100">En esta página, te invitamos a explorar el fascinante mundo
+                de la física, la ciencia que nos ayuda a
+                entender los principios fundamentales que rigen el universo. Aquí encontrarás los conceptos básicos
+                explicados de manera sencilla y accesible, para que puedas comprender y disfrutar de esta increíble
+                disciplina.</p>
+            <a data-aos="zoom-out" data-aos-duration="1500" href="#seccioninf">ver mas</a>
+        </div>
+        <video class="video" muted autoplay loop>
+            <source src="../imagenes_y_videos/galaxia_con.mp4">
+        </video>
+        <div class="capa"></div>
+    </main>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <section id="seccioninf">
+        <div class="titulo" data-aos="fade-up" data-aos-duration="800">
+            <h1>¿Qué es la física?</h1>
+        </div>
+        <div class="sec">
+            <div class="se1">
+                <p data-aos="fade-right" data-aos-duration="500">Es la ciencia que estudia los fenómenos naturales en
+                    los que no hay cambios en su composición de la
+                    materia.
+                    <br><br>
+                </p>
+                <p data-aos="fade-right" data-aos-duration="1000">La física es una de las disciplinas académicas más
+                    antiguas, cuyas raíces se remontan a los inicios
+                    de la
+                    civilización, cuando el hombre empezó a tratar de entender las fuerzas que regían el mundo a su
+                    alrededor.
+                    <br><br>
+                </p>
+                <p data-aos="fade-right" data-aos-duration="1500">Se trata de una disciplina tanto teórica (describe las
+                    leyes del universo) como experimental (pone
+                    en
+                    práctica de hipótesis respecto a dichas leyes), y se adhiere al modelo de comprobación y
+                    legitimación
+                    impulsado por el método científico. Es una de las ciencias fundamentales o centrales que existen, y
+                    dentro
+                    de su campo de estudio convergen a menudo la química, la biología y la electrónica, entre otras.
+                    <br><br> <br><br>
+                </p>
+                <p data-aos="fade-right" data-aos-duration="2000">A un lado podemos ver un ejemplo sobre física del
+                    péndulo de Newton.</p>
+            </div>
+            <div class="se2">
+                <div class="vid">
+                    <video muted autoplay loop>
+                        <source src="../imagenes_y_videos/fisica_concepto.mp4">
+                    </video>
+
+                </div>
+                <p data-aos="fade-left" data-aos-duration="1000">
+                    El péndulo de Newton es un dispositivo simple. <br> <br>
+                </p>
+                <p data-aos="fade-left" data-aos-duration="1500">
+                    Cuando esta bola choca con la siguiente en línea, transfiere su energía y su momento lineal. La
+                    segunda bola entonces transfiere su energía y momento lineal a la siguiente bola, y así
+                    sucesivamente, hasta que la última bola acaba impulsada al aire.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.0/gsap.min.js"></script>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script>
+        gsap.to('.contenido-sm .sec2sm', {
+            duration: 2,
+            y: '-=25',
+            repeat: -1,
+            yoyo: true,
+            ease: 'power1.inOut',
+        });
+        gsap.to('.image-conv img', {
+            duration: 2,
+            x: '-=30',
+            repeat: -1,
+            yoyo: true,
+            ease: 'power1.inOut',
+        });
+
+        $(document).ready(function () {
+            // Add smooth scrolling to all links
+            $("a").on('click', function (event) {
+
+                // Make sure this.hash has a value before overriding default behavior
+                if (this.hash !== "") {
+                    // Prevent default anchor click behavior
+                    event.preventDefault();
+
+                    // Store hash
+                    var hash = this.hash;
+
+                    // Using jQuery's animate() method to add smooth page scroll
+                    // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+                    $('html, body').animate({
+                        scrollTop: $(hash).offset().top
+                    }, 800, function () {
+
+                        // Add hash (#) to URL when done scrolling (default click behavior)
+                        window.location.hash = hash;
+                    });
+                } // End if
+            });
+        });
+    </script>
+    <script src="../JS/fisica.js"></script>
+</body>
+</html>

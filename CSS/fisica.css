@@ -1,0 +1,290 @@
+/*cada seccion de definiciones tiene su css y su "@media" junto con estos, para no confundir 
+y que no esten todos haste el final*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+    font-family: "Greycliff CF";
+}
+/*------------------------------------------------------------navegador-----------------------------------------------------*/
+.header {
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgb(0, 0, 0);
+    padding: 0px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    position: relative;
+}
+.logof {
+    font-size: 25px;
+    text-transform: uppercase;
+    color: white;
+}
+
+.logof a {
+    text-decoration: none;
+    color: white;
+}
+
+.navigation ul {
+    list-style: none;
+    z-index: 1000;
+}
+
+.header .navigation ul li {
+    float: left;
+    position: relative;
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.692), rgba(0, 0, 0, 0.336));
+}
+
+.header .navigation ul li a {
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+}
+
+.header .navigation ul li a:hover {
+    background-color: rgba(51, 21, 80, 0.658);
+}
+
+.header .navigation ul li ul {
+    position: absolute;
+    right: 0;
+    width: 300px;
+    background-color: rgba(1, 1, 1);
+    display: none;
+}
+
+.header .navigation ul li ul li a {
+    font-size: 15px;
+    text-transform: capitalize;
+
+}
+
+.header .navigation ul li ul li ul {
+    position: absolute;
+    top: 0;
+    right: 300px;
+
+}
+
+.header .navigation ul li ul li {
+    width: 100%;
+    background-color: black;
+
+}
+
+.header .navigation ul li:hover>ul {
+    display: initial;
+}
+
+#toggle,
+.header label {
+    display: none;
+    cursor: pointer;
+}
+
+.menu {
+    width: 45px;
+    height: 35px;
+
+}
+
+@media (max-width:950px) {
+    .header label {
+        display: initial;
+    }
+
+    .header {
+        padding: 20px 10%;
+    }
+
+    .header .navigation {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+    }
+
+    .header .navigation ul li {
+        width: 100%;
+    }
+
+    .header .navigation ul li a {
+        padding: 8px 30px 8px 10%;
+
+    }
+
+    .header .navigation ul li ul {
+        position: relative;
+        width: 100%;
+        left: 0;
+    }
+
+    .header .navigation ul li ul li {
+        background-color: rgba(0, 0, 0, 0.438);
+    }
+
+    .header .navigation ul li ul li ul {
+        position: relative;
+        width: 100%;
+        left: 0;
+    }
+
+    #toggle:checked~.navigation {
+        display: block;
+    }
+}
+
+/*---------------------------------------video------------------------------------*/
+#hero {
+    min-height: 100vh;
+    position: relative;
+    mask-image: linear-gradient(black 90%, transparent);
+
+}
+
+.promo {
+    padding-top: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.promo h1 {
+    font-size: 80px;
+    margin-bottom: 5%;
+    color: white;
+}
+
+.promo p {
+    font-size: 20px;
+    margin-bottom: 5%;
+    color: white;
+    text-align: center;
+
+}
+
+.promo a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    min-width: 20%;
+    text-align: center;
+    padding: 20px;
+    border-radius: 25px;
+    border-style: none;
+    background-color: rgba(24, 186, 214, 0.719);
+    transition: all 1s;
+}
+
+.promo a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px black;
+    transition: all 1s;
+}
+
+.video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+main .capa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0.3;
+    mix-blend-mode: overlay;
+}
+/*----------------------------------------texto (definicion de fisica y ejemplo)-------------------------------- */
+#seccioninf {
+    width: 100%;
+    min-height: 50vh;
+}
+
+#seccioninf .titulo {
+    width: 100%;
+    margin-bottom: 3%;
+}
+
+#seccioninf .titulo h1 {
+    color: white;
+    font-size: 50px;
+    text-align: center;
+}
+
+#seccioninf .sec {
+    display: flex;
+    width: 100%;
+    min-height: 50vh;
+    background-color: rgba(212, 210, 210, 0.034);
+}
+
+.sec .se1 {
+    width: 50%;
+    padding: 5%;
+}
+
+.sec .se1 p {
+    font-size: 20px;
+    color: white;
+}
+
+.sec .se2 {
+    width: 50%;
+    padding: 5%;
+}
+
+.sec .se2 p {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.sec .se2 .vid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3%;
+}
+
+.sec .se2 .vid video {
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width:800px) {
+    #seccioninf .sec {
+        flex-direction: column;
+    }
+
+    .sec .se1,
+    .sec .se2 {
+        width: 100%;
+    }
+
+}
