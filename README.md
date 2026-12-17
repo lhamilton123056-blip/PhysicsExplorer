@@ -1,7 +1,13 @@
-# PhysicsExplorer
+<p align="center">
+  <img src="PhysicsExplorer-banner.gif"
+       alt="PhysicsExplorer - Explore the Laws of the Universe"
+       width="100%">
+</p>
+
 A web-based educational platform designed to present fundamental concepts of classical physics and provide useful unit conversion tools.
 
 The website aims to make physics concepts easier to explore through an organized interface and interactive features.
+Preview
 
 ## Features
 - Educational content covering theoretical concepts in classical physics.
