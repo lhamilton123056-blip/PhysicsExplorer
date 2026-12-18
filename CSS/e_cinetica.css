@@ -248,3 +248,77 @@ body {
         width: 100%;
     }
 }
+
+/*-------------titulo ------------------*/
+.titulo-ec {
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+.titulo-ec h1 {
+    color: white;
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    padding: 10px;
+}
+/*----------------------------------------imagen y textos pegados---------------------------------------------------------*/
+.def-ec {
+    width: 100%;
+}
+.def-ec .cont-defec {
+    display: flex;
+    width: 100%;
+    min-height: 60vh;
+}
+.def-ec .cont-defec .img-defec,
+.def-ec .cont-defec  .textos {
+    width: 50%;
+    color: white;
+    margin: 15px;
+    padding: 15px;
+}
+.def-ec .cont-defec .img-defec {
+    width: 100%;
+    height: auto;
+    background-image: url('https://images.pexels.com/photos/749106/pexels-photo-749106.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+.def-ec .cont-defec .img-defec-2{
+    width: 33%;
+    height: auto;
+    background-image: url('../imgs_e_cinetica/enc4.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+.def-ec .cont-defec  .textos p{
+    font-size: 20px;
+    margin-bottom: 15%;
+    line-height: 1.5;
+}
+.def-ec .cont-defec  .textos .p {
+    margin-top: 10%;
+    line-height: 2;
+
+}
+@media (max-width:1000px) {
+    .def-ec .cont-defec  {
+        flex-direction: column;
+    }
+    .def-ec .cont-defec .img-defec,
+    .def-ec .cont-defec  .textos {
+        margin: 0px;
+        padding: 20px;
+         width: 100%;
+    }
+    .def-ec .cont-defec .img-defec {
+        min-height: 40vh;
+    }
+    .def-ec .cont-defec .img-defec-2 {
+        min-height: 100% !important;
+    }
+}
