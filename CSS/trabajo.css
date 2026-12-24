@@ -219,3 +219,31 @@ main .capa {
     opacity: 0.3;
     mix-blend-mode: overlay;
 }
+
+/*--------------------------------------------------imagenes y sus textos (ejemplos)--------------------------------*/
+.iyt {
+    width: 100%;
+}
+
+.iyt .iyt-content .secty1,
+.iyt .iyt-content .secty2 {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    background: rgba(255, 0, 0, 0.384);
+}
+.iyt .iyt-content .secty1 .imagenty1,
+.iyt .iyt-content .secty1  .textosty1,
+.iyt .iyt-content .secty2 .imagenty2 ,
+.iyt .iyt-content .secty2  .textosty2 {
+    width: 50%;
+}
+.iyt .iyt-content .secty1 .imagenty1 {
+    width: 100%;
+    height: auto;
+    background: url('https://www.65ymas.com/uploads/s1/22/45/37/que-postura-se-recomienda-para-que-los-mayores-cojan-y-levanten-objetos-de-peso-medio.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
