@@ -10,32 +10,8 @@
     <link rel="stylesheet" href="../static/CSS/index.css">
 </head>
 <body>
-    <header class="header">
-        <div class="logof"><a href="/">Menu</a></div>
-        <input type="checkbox" id="toggle">
-        <label for="toggle" ><i style="font-size: 30px; color: white;" class="fa-solid fa-bars menu" alt="menu"></i></label>
-        <nav class="navigation">
-            <ul>
-                <li><a href="{{ url_for('fisica') }}">Sobre Física</a></li>
-                <li><a href="#">Temas +</a>
-                    <ul>
-                        <li><a href="{{ url_for('friccion') }}">Fricción</a></li>
-                        <li><a href="{{ url_for('e_cinetica') }}">Energía Cinética</a></li>
-                        <li><a href="{{ url_for('e_potencial') }}">Energía Potencial</a></li>
-                        <li><a href="{{ url_for('trabajo') }}">Trabajo</a></li>
-                        <li><a href="{{ url_for('potencia') }}">Potencia</a>
-                        </li>
-                    </ul>
-                </li>
-                <li><a href="#">Nosotros +</a>
-                    <ul>
-                        <li><a href="{{ url_for('conclusiones') }}">Conclusiones</a></li>
-                        <li><a href="{{ url_for('bibliografias') }}">Bibliografias</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
-    </header>
+    {% extends "layouts/nav_footer.html" %}
+    {% block content %}
     
     <div class="hero">
         <video src="../static/imagenes_y_videos/video.mp4" autoplay muted loop></video> 
@@ -75,5 +51,7 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
     <script src="../static/JS/index.js"></script>
+
+    {% endblock %}
 </body> 
 </html>
