@@ -37,5 +37,11 @@ def sobre_nosotros():
 def trabajo():
     return render_template("trabajo.html")
 
+# layouts
+@app.route('/nav_footer')
+def nav_footer():
+    return render_template("layouts/nav_footer.html")
+
+
 if __name__ == "__main__":
     app.run(debug=True)
