@@ -9,35 +9,12 @@
     integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Trabajo En Física | Física </title>
-    <link rel="stylesheet" href="../CSS/trabajo.css">
+    <link rel="stylesheet" href="../static/CSS/trabajo.css">
 </head>
 <body>
-    <header class="header">
-        <div class="logof" data-aos="fade-down" data-aos-duration="800"><a href="../index.html">Menu</a></div>
-        <input type="checkbox" id="toggle">
-        <label for="toggle"><i style="font-size: 30px; color: white;" class="fa-solid fa-bars menu"
-                alt="menu"></i></label>
-        <nav class="navigation">
-            <ul data-aos="fade-down" data-aos-duration="800">
-                <li><a href="#">Sobre Física</a></li>
-                <li><a href="#">Temas +</a>
-                    <ul>
-                        <li><a href="./friccion.html">Fricción</a></li>
-                        <li><a href="./e_cinetica.html">Energía Cinética</a></li>
-                        <li><a href="./e_potencial.html">Energía Potencial</a></li>
-                        <li><a href="./trabajo.html">Trabajo</a></li>
-                        <li><a href="./potencia.html">Potencia</a></li>
-                    </ul>
-                </li>
-                <li><a href="#">Nosotros +</a>
-                    <ul>
-                        <li><a href="./conclusiones.html">Conclusiones</a></li>
-                        <li><a href="./bibliografias.html">Bibliografias</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
-    </header>
+
+    {% extends "layouts/nav_footer.html" %}
+    {% block content %}
 
     <main id="hero">
         <div class="promo">
@@ -47,7 +24,7 @@
             <a data-aos="zoom-out" data-aos-duration="1500" href="#seccioninf">ver ejemplos</a>
         </div>
         <video class="video" muted autoplay loop>
-            <source src="../imgs_trabajo/press_banca.mp4">
+            <source src="../static/imgs_trabajo/press_banca.mp4">
         </video>
         <div class="capa"></div>
     </main>
@@ -92,10 +69,10 @@
 
         <div class="row">
             <div class="col-md-6">
-                <img src="../imgs_trabajo/trab1.jpeg">
+                <img src="../static/imgs_trabajo/trab1.jpeg">
             </div>
             <div class="col-md-6">
-                <img src="../imgs_trabajo/trab2.jpeg">
+                <img src="../static/imgs_trabajo/trab2.jpeg">
             </div>
         </div>
 
@@ -265,6 +242,8 @@
             </div>
         </div>
     </footer>
+
+    {% endblock %}
 </body>
 </html>
 

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="https://cdn-icons-png.freepik.com/512/3334/3334091.png">
-    <link rel="stylesheet" href="../CSS/friccion.css">
+    <link rel="stylesheet" href="../static/CSS/friccion.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -12,31 +12,9 @@
     <title>Fricción | Física</title>
 </head>
 <body>
-    <header class="header">
-        <div class="logof"><a href="#">Menu</a></div>
-        <input type="checkbox" id="toggle">
-        <label for="toggle"><i style="font-size: 30px; color: white;" class="fa-solid fa-bars menu"alt="menu"></i></label>
-        <nav class="navigation">
-            <ul>
-                <li><a href="fisica.html">Sobre Física</a></li>
-                <li><a href="#">Temas +</a>
-                    <ul>
-                        <li><a href="./friccion.html">Fricción</a></li>
-                        <li><a href="./e_cinetica.html">Energía Cinética</a></li>
-                        <li><a href="./e_potencial.html">Energía Potencial</a></li>
-                        <li><a href="./trabajo.html">Trabajo</a></li>
-                        <li><a href="./potencia.html">Potencia</a></li>
-                    </ul>
-                </li>
-                <li><a href="#">Nosotros +</a>
-                    <ul>
-                        <li><a href="./conclusiones.html">Conclusiones</a></li>
-                        <li><a href="./bibliografias.html">Bibliografias</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
-    </header>
+    {% extends "layouts/nav_footer.html" %}
+    {% block content %}
+
 
 
     <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -102,5 +80,7 @@
             </div>
         </div>
     </footer>
+
+    {% endblock %}
 </body>
 </html>
