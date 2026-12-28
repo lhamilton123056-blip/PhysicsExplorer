@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="PhysicsExplorer-banner.gif"
        alt="PhysicsExplorer"
        width="100%">
@@ -7,7 +7,8 @@
 A web-based educational platform designed to present fundamental concepts of classical physics and provide useful unit conversion tools.
 
 The website aims to make physics concepts easier to explore through an organized interface and interactive features.
-Preview
+
+## Preview
 
 ## Features
 - Educational content covering theoretical concepts in classical physics.
@@ -22,3 +23,10 @@ Preview
 
 ## Project Type
 Academic team project.
+
+## Creators
+- Oscar Favio Alberto Acevedo Medina
+- Paulett Ochoa Hernández
+- Jose Leonardo Olivares Aranda
+- Martin Alejandro Perez Bernal
+- Fabian Trejo Garcia
