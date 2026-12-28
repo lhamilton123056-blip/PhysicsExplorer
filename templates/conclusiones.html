@@ -16,34 +16,8 @@
 </head>
 
 <body>
-    <header class="header">
-        <div class="logof"><a href="#">Menu</a></div>
-        <input type="checkbox" id="toggle">
-        <label for="toggle"><i style="font-size: 30px; color: white;" class="fa-solid fa-bars menu"
-                alt="menu"></i>
-        </label>
-        
-        <nav class="navigation">
-            <ul>
-                <li><a href="fisica.html">Sobre Física</a></li>
-                <li><a href="#">Temas +</a>
-                    <ul>
-                        <li><a href="./friccion.html">Fricción</a></li>
-                        <li><a href="./e_cinetica.html">Energía Cinética</a></li>
-                        <li><a href="./e_potencial.html">Energía Potencial</a></li>
-                        <li><a href="./trabajo.html">Trabajo</a></li>
-                        <li><a href="./potencia.html">Potencia</a></li>
-                    </ul>
-                </li>
-                <li><a href="#">Nosotros +</a>
-                    <ul>
-                        <li><a href="./conclusiones.html">Conclusiones</a></li>
-                        <li><a href="./bibliografias.html">Bibliografias</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
-    </header>
+    {% extends "layouts/nav_footer.html" %}
+    {% block content %}
     <br><br><br><br><br><br><br><br><br>
 
     <section class="wrapper">
@@ -174,5 +148,6 @@
     <script>
         AOS.init();
     </script>
+    {% endblock %}  
 </body>
 </html>
