@@ -7,5 +7,35 @@ app = Flask(__name__)
 def index():
     return render_template("index.html")
 
+
+
+@app.route('/bibliografias')
+def bibliografias():
+    return render_template("bibliografias.html")
+@app.route('/conclusiones')
+def conclusiones():
+    return render_template("conclusiones.html")
+@app.route('/e_cinetica')
+def e_cinetica():
+    return render_template("e_cinetica.html")
+@app.route('/e_potencial')
+def e_potencial():
+    return render_template("e_potencial.html")
+@app.route('/fisica')
+def fisica():
+    return render_template("fisica.html")
+@app.route('/friccion')
+def friccion():
+    return render_template("friccion.html")
+@app.route('/potencia')
+def potencia():
+    return render_template("potencia.html")
+@app.route('/sobre_nosotros')
+def sobre_nosotros():
+    return render_template("sobre_nosotros.html")
+@app.route('/trabajo')
+def trabajo():
+    return render_template("trabajo.html")
+
 if __name__ == "__main__":
     app.run(debug=True)
