@@ -9,6 +9,9 @@ body {
     background-color: rgb(12, 12, 12);
 }
 
+#nav{
+    top:0 !important;
+}
 /*--------navegador-----*/
 .header {
     top: 0;
